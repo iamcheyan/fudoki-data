@@ -1,0 +1,8 @@
+{
+  "repository": "iamcheyan/fudoki-data",
+  "file": "sync/fudoki-v1.enc.json",
+  "format": "fudoki-sync-v1",
+  "cipher": "AES-256-GCM",
+  "keyDerivation": { "algorithm": "PBKDF2", "hash": "SHA-256", "iterations": 600000 },
+  "encryptedFields": ["articles", "readingPreferences"]
+}
