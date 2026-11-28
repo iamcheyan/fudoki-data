@@ -1,5 +1,9 @@
 (async () => {
   const extensionLibrary = window.FudokiExtensionLibrary;
+  if (document.querySelector('meta[name="fudoki-synced-reader"]') && !extensionLibrary) {
+    document.body.textContent = '阅读器未能载入，请返回文章库并刷新。';
+    return;
+  }
   if (extensionLibrary) {
     try { await extensionLibrary.ready; }
     catch (error) { console.error(error); document.body.textContent = '无法读取扩展文章库。请重新打开后再试。'; return; }

@@ -132,7 +132,7 @@ window.fudokiReaderSnapshot = () => snapshot && structuredClone(snapshot);
 function mountReader(){
   const frame = document.createElement('iframe');
   frame.title = 'Fudoki 阅读与分词';
-  frame.src = 'reader/';
+  frame.src = 'reader/?v=64d579ddb74f';
   $('reader').replaceChildren(frame);
 }
 async function load(secret){
